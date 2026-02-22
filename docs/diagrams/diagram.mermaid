@@ -1,0 +1,7 @@
+graph TD
+    User((Dev)) -->|VS Code| K8s[Kubernetes Cluster]
+    K8s --> Redis[(Redis Cache)]
+    K8s --> Backend
+    K8s --> Monitoring[Grafana/Loki]
+    Backend -->|Log| Monitoring
+    Redis -->|Metrics| Monitoring
